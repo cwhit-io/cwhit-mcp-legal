@@ -1,0 +1,6 @@
+{
+  "name": "workspace-mcp-site",
+  "main": "dist/worker.js",
+  "compatibility_date": "2026-12-01",
+  "routes": [{ "pattern": "workspace-mcp.cwhit.io", "custom_domain": true }]
+}

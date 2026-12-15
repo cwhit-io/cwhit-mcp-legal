@@ -1,0 +1,14 @@
+{
+  "name": "workspace-mcp-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Cloudflare Worker that serves the homepage and privacy policy for the Workspace MCP app",
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node test.mjs"
+  }
+}
